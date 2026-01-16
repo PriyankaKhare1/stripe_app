@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Posts" %>
+
+<div id="posts" class="grid grid-clols-1 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-4 gap-8 mt-8" >
+  <%= render partial: "post_list", locals: { posts: @posts } %>
+</div>
+
+
+<%= link_to "New post", new_post_path %>
